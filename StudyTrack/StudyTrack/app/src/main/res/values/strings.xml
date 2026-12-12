@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StudyTrack</string>
+    <string name="app_tagline">Keep your study plan on track</string>
+    <string name="all_tasks">All</string>
+    <string name="pending_tasks">Pending</string>
+    <string name="completed_tasks">Completed</string>
+    <string name="total">Total</string>
+    <string name="pending">Pending</string>
+    <string name="done">Done</string>
+    <string name="overdue">Overdue</string>
+    <string name="your_tasks">Your tasks</string>
+    <string name="sort">Sort</string>
+    <string name="sort_by_due_date">Due date</string>
+    <string name="sort_by_priority">Priority</string>
+    <string name="sort_by_recent">Recently added</string>
+    <string name="no_tasks_title">Nothing here yet</string>
+    <string name="no_tasks_subtitle">Tap the + button to add your first study task.</string>
+    <string name="no_tasks_for_filter">No matching tasks</string>
+    <string name="no_tasks_for_filter_subtitle">Try another filter or add a new task.</string>
+    <string name="add_task">Add task</string>
+    <string name="edit_task">Edit task</string>
+    <string name="task_title">Task title</string>
+    <string name="task_title_hint">e.g. Complete Java lab record</string>
+    <string name="subject">Subject</string>
+    <string name="subject_hint">e.g. Java Programming</string>
+    <string name="due_date">Due date</string>
+    <string name="select_due_date">Select due date</string>
+    <string name="priority">Priority</string>
+    <string name="notes">Notes</string>
+    <string name="notes_hint">Add any helpful details (optional)</string>
+    <string name="mark_completed">Mark this task as completed</string>
+    <string name="save_task">Save task</string>
+    <string name="update_task">Update task</string>
+    <string name="delete_task">Delete task</string>
+    <string name="task_saved">Task saved</string>
+    <string name="task_updated">Task updated</string>
+    <string name="task_deleted">Task deleted</string>
+    <string name="task_status_updated">Task status updated</string>
+    <string name="delete_task_question">Delete this task?</string>
+    <string name="delete_task_message">This action cannot be undone.</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="mark_done">Mark done</string>
+    <string name="reopen_task">Reopen</string>
+    <string name="completed">Completed</string>
+    <string name="due_today">Due today</string>
+    <string name="due_prefix">Due %1$s</string>
+    <string name="overdue_label">Overdue · %1$s</string>
+    <string name="general_subject">General</string>
+    <string name="title_required">Please enter a task title.</string>
+    <string name="priority_low">Low</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_high">High</string>
+    <string name="more_actions">More actions</string>
+    <string name="back">Back</string>
+    <string name="task_count_format">%1$d tasks</string>
+    <string-array name="priority_options">
+        <item>@string/priority_low</item>
+        <item>@string/priority_medium</item>
+        <item>@string/priority_high</item>
+    </string-array>
+</resources>
+

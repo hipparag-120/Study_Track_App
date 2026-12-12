@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.StudyTrack" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#A5D5EE</item>
+        <item name="colorOnPrimary">#00344A</item>
+        <item name="colorSecondary">#FFB59D</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">#0F2935</item>
+        <item name="android:navigationBarColor">#101416</item>
+    </style>
+</resources>
+
